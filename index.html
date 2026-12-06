@@ -1,0 +1,601 @@
+
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>後藤 裕文 (@gohi62) | 公式リンク集</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Noto+Sans+JP:wght@400;500;600&family=Noto+Serif+JP:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-page: #ffffff;
+      --bg-card: #ffffff;
+      --bg-card-hover: #faf9f6;
+      --bg-pill: #f5f3ee;
+      --text-primary: #1f2421;
+      --text-secondary: #5a605b;
+      --text-muted: #7a807b;
+      --accent: #3d5a45;
+      --accent-soft: #eef3ef;
+      --border-subtle: #e7e4dc;
+      --border-hover: #c5bfb2;
+      --shadow-soft: 0 2px 10px rgba(31, 36, 33, 0.04);
+      --shadow-hover: 0 6px 18px rgba(31, 36, 33, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      background-color: var(--bg-page);
+      color: var(--text-primary);
+      font-family: "Inter", "Noto Sans JP", -apple-system, BlinkMacSystemFont, "Hiragino Sans", sans-serif;
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    .page-wrapper {
+      max-width: 640px;
+      margin: 0 auto;
+      padding: 32px 20px 48px;
+    }
+
+    /* Profile Header */
+    .hero-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: var(--shadow-soft);
+      margin-bottom: 28px;
+    }
+
+    .profile-body {
+      padding: 32px 24px 28px;
+      text-align: center;
+    }
+
+    .avatar-wrap {
+      width: 144px;
+      height: 144px;
+      margin: 0 auto 18px;
+      border-radius: 50%;
+      overflow: hidden;
+      border: 3px solid var(--bg-pill);
+      box-shadow: 0 4px 14px rgba(31, 36, 33, 0.08);
+      background-color: #f7f6f2;
+    }
+
+    .avatar-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .handle-badge {
+      display: inline-block;
+      font-size: 0.8125rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--accent);
+      background-color: var(--accent-soft);
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 10px;
+    }
+
+    .profile-name {
+      font-family: "Noto Serif JP", "Hiragino Mincho ProN", "Yu Mincho", serif;
+      font-size: 1.625rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      color: var(--text-primary);
+      margin-bottom: 6px;
+    }
+
+    .profile-role {
+      font-size: 0.9375rem;
+      color: var(--text-secondary);
+      margin-bottom: 16px;
+    }
+
+    .contact-row {
+      display: inline-flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+    }
+
+    .email-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 0.875rem;
+      color: var(--text-primary);
+      background-color: var(--bg-pill);
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 6px 14px;
+      text-decoration: none;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .email-link:hover {
+      background-color: #edeae2;
+      border-color: var(--border-hover);
+    }
+
+    .copy-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-family: inherit;
+      font-size: 0.8125rem;
+      font-weight: 500;
+      color: var(--text-secondary);
+      background-color: #ffffff;
+      border: 1px solid var(--border-subtle);
+      border-radius: 999px;
+      padding: 6px 12px;
+      cursor: pointer;
+      transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .copy-btn:hover {
+      background-color: var(--bg-pill);
+      color: var(--text-primary);
+      border-color: var(--border-hover);
+    }
+
+    /* Section Label */
+    .section-heading {
+      font-family: "Noto Serif JP", "Hiragino Mincho ProN", serif;
+      font-size: 0.875rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: var(--text-muted);
+      text-align: center;
+      margin-bottom: 14px;
+    }
+
+    /* Links List */
+    .links-list {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    .link-card {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 15px 18px;
+      background-color: var(--bg-card);
+      border: 1px solid var(--border-subtle);
+      border-radius: 12px;
+      text-decoration: none;
+      color: var(--text-primary);
+      box-shadow: var(--shadow-soft);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease, background-color 0.18s ease;
+    }
+
+    .link-card:hover {
+      transform: translateY(-1px);
+      background-color: var(--bg-card-hover);
+      border-color: var(--border-hover);
+      box-shadow: var(--shadow-hover);
+    }
+
+    .link-card:active {
+      transform: translateY(0);
+    }
+
+    .link-left {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      min-width: 0;
+    }
+
+    .link-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 10px;
+      background-color: var(--bg-pill);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .link-text {
+      min-width: 0;
+    }
+
+    .link-title {
+      font-size: 0.975rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      line-height: 1.35;
+    }
+
+    .link-sub {
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .link-arrow {
+      color: var(--text-muted);
+      flex-shrink: 0;
+      transition: transform 0.18s ease, color 0.18s ease;
+    }
+
+    .link-card:hover .link-arrow {
+      transform: translateX(3px);
+      color: var(--accent);
+    }
+
+    .footer-note {
+      margin-top: 32px;
+      text-align: center;
+      font-size: 0.75rem;
+      color: var(--text-muted);
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(16px);
+      background-color: #1f2421;
+      color: #ffffff;
+      font-size: 0.85rem;
+      padding: 10px 18px;
+      border-radius: 999px;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s ease, transform 0.2s ease;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      z-index: 50;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateX(-50%) translateY(0);
+    }
+
+    @media (max-width: 480px) {
+      .page-wrapper {
+        padding: 20px 14px 36px;
+      }
+      .profile-body {
+        padding: 24px 16px 22px;
+      }
+      .avatar-wrap {
+        width: 124px;
+        height: 124px;
+      }
+      .profile-name {
+        font-size: 1.45rem;
+      }
+      .link-card {
+        padding: 13px 14px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page-wrapper">
+    <section class="hero-card">
+      <div class="profile-body">
+        <div class="avatar-wrap">
+          <img
+            src="https://drive.google.com/uc?export=view&id=1hv2HjjpYrgWzpHU_f2hr3f4zZrEGD51W"
+            alt="後藤裕文のプロフィール写真"
+            onerror="this.onerror=null; this.src='https://drive.google.com/thumbnail?id=1hv2HjjpYrgWzpHU_f2hr3f4zZrEGD51W&sz=w1600';"
+          >
+        </div>
+        <span class="handle-badge">@gohi62</span>
+        <h1 class="profile-name">後藤 裕文</h1>
+        <p class="profile-role">裏千家茶道 準教授（裏千家茶道流水会） ／ 塗紙器作家</p>
+        <div class="contact-row">
+          <a class="email-link" href="mailto:gohi62@gmail.com">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="20" height="16" x="2" y="4" rx="2"/>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
+            </svg>
+            <span>gohi62@gmail.com</span>
+          </a>
+          <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="メールアドレスをコピー">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2"/>
+              <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/>
+            </svg>
+            <span>コピー</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <h2 class="section-heading">LINKS</h2>
+
+    <nav class="links-list" aria-label="関連リンク">
+      <a class="link-card" href="https://gohi62.stores.jp/" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <span class="link-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 8h12l1 13H5L6 8Z"/>
+              <path d="M9 9V6a3 3 0 0 1 6 0v3"/>
+            </svg>
+          </span>
+          <div class="link-text">
+            <div class="link-title">ネットショップ（STORES）</div>
+            <div class="link-sub">紙のものづくりの動画教材</div>
+          </div>
+        </div>
+        <svg class="link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
+      </a>
+
+      <a class="link-card" href="https://gohi62.jp" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <span class="link-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+              <path d="M2 12h20"/>
+            </svg>
+          </span>
+          <div class="link-text">
+            <div class="link-title">公式サイト</div>
+            <div class="link-sub">gohi62.jp</div>
+          </div>
+        </div>
+        <svg class="link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
+      </a>
+
+      <a class="link-card" href="https://www.amazon.co.jp/shop/gohi62/list/3MA3JLJSTLUGA?ref_=aipsflist" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <span class="link-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z"/>
+              <path d="M3 6h18"/>
+              <path d="M16 10a4 4 0 0 1-8 0"/>
+            </svg>
+          </span>
+          <div class="link-text">
+            <div class="link-title">Amazonのお気に入り商品</div>
+            <div class="link-sub">制作道具や愛用品のリスト</div>
+          </div>
+        </div>
+        <svg class="link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
+      </a>
+
+      <a class="link-card" href="https://www.instagram.com/gohi62/" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <span class="link-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5"/>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/>
+            </svg>
+          </span>
+          <div class="link-text">
+            <div class="link-title">インスタグラム</div>
+            <div class="link-sub">@gohi62</div>
+          </div>
+        </div>
+        <svg class="link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
+      </a>
+
+      <a class="link-card" href="https://www.nurishiki.com" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <span class="link-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="10"/>
+              <path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/>
+              <path d="M2 12h20"/>
+            </svg>
+          </span>
+          <div class="link-text">
+            <div class="link-title">塗紙器サイト</div>
+            <div class="link-sub">www.nurishiki.com</div>
+          </div>
+        </div>
+        <svg class="link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
+      </a>
+
+      <a class="link-card" href="https://www.ryusuikai.com" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <span class="link-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M9.5 15v5.5a1.5 1.5 0 0 0 1.5 1.5h2a1.5 1.5 0 0 0 1.5-1.5V15"/>
+              <path d="M9 15h6"/>
+              <path d="M9.5 17.3h5"/>
+              <path d="M9.5 15C7.2 11.2 6.8 6.5 8.8 3.5c.8-1.1 1.7-.9 2 .3"/>
+              <path d="M14.5 15c2.3-3.8 2.7-8.5.7-11.5-.8-1.1-1.7-.9-2 .3"/>
+              <path d="M10.7 15c-1.1-3.8-1.3-8.2 0-11.5"/>
+              <path d="M13.3 15c1.1-3.8 1.3-8.2 0-11.5"/>
+              <path d="M12 15V3.2"/>
+            </svg>
+          </span>
+          <div class="link-text">
+            <div class="link-title">裏千家茶道流水会</div>
+            <div class="link-sub">www.ryusuikai.com</div>
+          </div>
+        </div>
+        <svg class="link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
+      </a>
+
+      <a class="link-card" href="https://www.threads.com/@gohi62" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <span class="link-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="12" r="4"/>
+              <path d="M16 8v5a3 3 0 0 0 6 0v-1a10 10 0 1 0-4 8"/>
+            </svg>
+          </span>
+          <div class="link-text">
+            <div class="link-title">Threads</div>
+            <div class="link-sub">@gohi62</div>
+          </div>
+        </div>
+        <svg class="link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
+      </a>
+
+      <a class="link-card" href="https://www.facebook.com/share/1cxX8ozhLj/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <span class="link-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/>
+            </svg>
+          </span>
+          <div class="link-text">
+            <div class="link-title">Facebook</div>
+            <div class="link-sub">後藤裕文</div>
+          </div>
+        </div>
+        <svg class="link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
+      </a>
+
+      <a class="link-card" href="https://x.com/gohi62" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <span class="link-icon" aria-hidden="true">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 4l11.733 16h4.267l-11.733 -16z"/>
+              <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/>
+            </svg>
+          </span>
+          <div class="link-text">
+            <div class="link-title">X (Twitter)</div>
+            <div class="link-sub">@gohi62</div>
+          </div>
+        </div>
+        <svg class="link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
+      </a>
+
+      <a class="link-card" href="https://www.youtube.com/channel/UCMZS1QOFpPvukTEle9fgK9g" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <span class="link-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/>
+              <path d="m10 15 5-3-5-3v6Z"/>
+            </svg>
+          </span>
+          <div class="link-text">
+            <div class="link-title">YouTube</div>
+            <div class="link-sub">公式チャンネル</div>
+          </div>
+        </div>
+        <svg class="link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
+      </a>
+
+      <a class="link-card" href="https://gohi62-lab.github.io/go-receipt/" target="_blank" rel="noopener noreferrer">
+        <div class="link-left">
+          <span class="link-icon" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="5" y="2" width="14" height="20" rx="2"/>
+              <path d="M9 7h6"/>
+              <path d="M9 11h6"/>
+              <path d="M9 15h4"/>
+            </svg>
+          </span>
+          <div class="link-text">
+            <div class="link-title">タクシー料金レシート生成</div>
+            <div class="link-sub">タクシー領収書の印刷用PDF作成</div>
+          </div>
+        </div>
+        <svg class="link-arrow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="m9 18 6-6-6-6"/>
+        </svg>
+      </a>
+    </nav>
+
+    <footer class="footer-note">
+      &copy; 2026 後藤 裕文 (@gohi62)
+    </footer>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite">メールアドレスをコピーしました</div>
+
+  <script>
+    (function () {
+      const copyBtn = document.getElementById('copyEmailBtn');
+      const toast = document.getElementById('toast');
+      let toastTimer = null;
+
+      function showToast(msg) {
+        toast.textContent = msg;
+        toast.classList.add('show');
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toast.classList.remove('show');
+        }, 2200);
+      }
+
+      copyBtn.addEventListener('click', function () {
+        const email = 'gohi62@gmail.com';
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(function () {
+            showToast('メールアドレスをコピーしました');
+          }).catch(function () {
+            fallbackCopy(email);
+          });
+        } else {
+          fallbackCopy(email);
+        }
+      });
+
+      function fallbackCopy(text) {
+        const area = document.createElement('textarea');
+        area.value = text;
+        area.style.position = 'fixed';
+        area.style.opacity = '0';
+        document.body.appendChild(area);
+        area.focus();
+        area.select();
+        try {
+          document.execCommand('copy');
+          showToast('メールアドレスをコピーしました');
+        } catch (e) {
+          showToast('コピーに失敗しました');
+        }
+        document.body.removeChild(area);
+      }
+    })();
+  </script>
+</body>
+</html>
